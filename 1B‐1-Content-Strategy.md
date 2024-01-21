@@ -5,11 +5,11 @@
 * Improve user experience 
 ## User personas
 ## Baljit Singh 
-He is new entrepreneur, wants to start new plant business. He aspires to build a successful plant nursery that not only generates income but also contributes to the community's awareness of sustainable living and the benefits of plants.
+Baljit is new entrepreneur, wants to start new plant business. He aspires to build a successful plant nursery that not only generates income but also contributes to the community's awareness of sustainable living and the benefits of plants.
 ## Josies 
-she is old retired woman, owner of two home gardens. She loves planting new flower varieties and is dedicated to continuously improving her gardening skills. Alongside cultivating beautiful flowers, Josie also grows home vegetables for organic produce. Josie remains passionate about gardening and values staying informed about new plant varieties and techniques for better home gardening.
+Josies is old retired woman, owner of two home gardens. She loves planting new flower varieties and is dedicated to continuously improving her gardening skills. Alongside cultivating beautiful flowers, Josie also grows home vegetables for organic produce. She remains passionate about gardening and values staying informed about new plant varieties and techniques for better home gardening.
 ## Jackie
-She is gardener at NIC. She decorates all gardens in college with beautiful flowers as well as with different types of grass and with just green plants. She also make designs in garden by using different plants. she always seeking for new varieties of flowers. 
+Jackie is gardener at NIC. She decorates all gardens in college with beautiful flowers as well as with different types of grass and with just green plants. She also make designs in garden by using different plants. She always seeking for new varieties of flowers. 
 ## Need statements
 Josie's, a home gardener, need a way to decorate her garden with different plants so that she can enjoy her leisure time.
 
