@@ -1,8 +1,8 @@
 # Outback Nursery Site Redesign
 ## Business goals
-
-* Increase sales
-* Improve user experience
+* Increase Sales Revenue
+* Enhance Online Presence
+* Improve user experience 
 ## User personas
 ## Baljit Singh 
 He is new entrepreneur, wants to start new plant business. He aspires to build a successful plant nursery that not only generates income but also contributes to the community's awareness of sustainable living and the benefits of plants.
@@ -27,6 +27,7 @@ Baljit, a new entrepreneur, needs a way to identify and understand the planting 
 * Logo
 * Main navigation
 * Search
+* Cart icon
 * Blogs/News
 2. Footer
 * logo
@@ -53,17 +54,17 @@ Baljit, a new entrepreneur, needs a way to identify and understand the planting 
 ### FAQ's and Gift Certificates
 1. Header
 2. Gift Certificates
-3. FAQ's
+3. FAQ's/Tips for planting 
 4. Footer
 ### Testimonials
 1. Header
 2. Reviews
-3. CTA for social media
+3. CTA for social media sites
 4. Footer
 ### Contact us
 1. Header
 2. Address/ Online way to connect 
-3. Location
+3. Location/Map
 4. Footer
  
 
