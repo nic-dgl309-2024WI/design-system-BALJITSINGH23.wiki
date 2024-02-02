@@ -1,7 +1,7 @@
 # Outback Nursery Site Redesign
 ## Business goals
 * Increase Sales Revenue
-* Enhance Online Presence
+* Create a gardening community
 * Improve user experience 
 ## User personas
 ### Baljit Singh 
@@ -27,7 +27,6 @@ Baljit, a new entrepreneur, needs a way to identify and understand the planting 
 * Logo
 * Main navigation
 * Search
-* Cart icon
 * Blogs/News
 2. Footer
 * logo
