@@ -36,35 +36,28 @@ Baljit, a new entrepreneur, needs a way to identify and understand the planting 
 * Privacy Policy
 * Terms and Conditions
 ###  Home page
-1. Header
-2. Hero
-3. Products
-4. Testimonials
-5. FAQ's and Gift Certificates
-6. Call to action
-7. About us 
-8. Footer
+1. Hero
+2. Products
+3. Testimonials(CTA for social media )
+4. FAQ's ( CTA for About us page )
+5. Call to action ( CTA for contact form )
+6. About us ( CTA for about us page ) 
 ### Products
-1. Header
-2. Special offers/ Promotions
-3. Products list
-4. Information
-5. Footer
-### FAQ's and Gift Certificates
-1. Header
-2. Gift Certificates
-3. FAQ's/Tips for planting 
-4. Footer
-### Testimonials
-1. Header
-2. Reviews
-3. CTA for social media sites
-4. Footer
+1. Special offers/ Promotions
+2. Product list (All plants and trees)
+3. Gift Certificates
+4. Annette's Favorite(List of filtered trees and plants) 
+### FAQ's
+1. FAQ's/Tips for planting 
+2. Essential steps after planting
+3. Plant spacing and special note  
+### About Us 
+1. Our History
+2. Customer's satisfaction stories
+3. Reviews(posts from social media)(CTA for social media sites)
 ### Contact us
-1. Header
-2. Contact map
-3. Address/ Online way to connect 
-4. Location/Map
-5. Footer
+1. Contact form
+2. Address/ Online way to connect 
+3. Location/Map
  
 
