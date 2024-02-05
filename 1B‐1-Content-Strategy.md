@@ -38,10 +38,9 @@ Baljit, a new entrepreneur, needs a way to identify and understand the planting 
 ###  Home page
 1. Hero
 2. Products
-3. Testimonials(CTA for social media )
-4. FAQ's ( CTA for About us page )
-5. Call to action ( CTA for contact form )
-6. About us ( CTA for about us page ) 
+3 FAQ's ( CTA for About us page )
+4. Call to action ( CTA for contact form )
+5. About us ( CTA for about us page ) 
 ### Products
 1. Special offers/ Promotions
 2. Product list (All plants and trees)
