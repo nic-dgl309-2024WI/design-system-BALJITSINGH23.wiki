@@ -8,8 +8,8 @@
 Baljit is new entrepreneur, wants to start new plant business. He aspires to build a successful plant nursery that not only generates income but also contributes to the community's awareness of sustainable living and the benefits of plants.
 ### Josies 
 Josies is old retired woman, owner of two home gardens. She loves planting new flower varieties and is dedicated to continuously improving her gardening skills. Alongside cultivating beautiful flowers, Josie also grows home vegetables for organic produce. She remains passionate about gardening and values staying informed about new plant varieties and techniques for better home gardening.
-### Jackie
-Jackie is gardener at NIC. She decorates all gardens in college with beautiful flowers as well as with different types of grass and with just green plants. She also make designs in garden by using different plants. She always seeking for new varieties of flowers. 
+### Sam
+Sam is botany student at NIC. He needs a platform to conduct research on plants for his project. This will enable him to gather relevant information and complete his observational research with accurate and meaningful outcomes specifically related to plant biology.
 ## Need statements
 Josie's, a home gardener, need a way to decorate her garden with different plants so that she can enjoy her leisure time.
 
